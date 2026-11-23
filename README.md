@@ -1,7 +1,5 @@
 # Reemika Das — Portfolio Website
 
-[![Deploy portfolio to GitHub Pages](https://github.com/reemikadas/reemikadas.github.io/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/reemikadas/reemikadas.github.io/actions/workflows/deploy-pages.yml)
-
 A responsive, configuration-driven portfolio showcasing my experience and projects across applied AI, data science, business intelligence, and data engineering.
 
 ## Portfolio links
